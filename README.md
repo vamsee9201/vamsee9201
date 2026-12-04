@@ -235,125 +235,148 @@ business metrics, improving forecast reliability by approximately 15%.
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 **Data Science ADK Agent**
-**Conversational Analytics Platform**
+### ⚙️ **driftguard**
+**MLOps**
 
-A local-first web application enabling CSV dataset exploration through natural language conversation, featuring Google ADK coordinator with embedded analyst agent for focused questions and exploratory analysis.
+An end-to-end ML lifecycle that monitors itself: train, register in MLflow, serve with FastAPI, detect drift, retrain. It is demonstrated on 2011 to 2012 bike-share demand, a shift that feature-only monitoring would miss.
 
-```yaml
-Technology Stack:
-Backend: Python • FastAPI • Google ADK
-AI/ML: Gemini 3.8 Flash • LangChain • Agentic Tools
-Data: Pandas • Scikit-learn • Statistical Analysis
-Frontend: Framework-free Responsive UI
-Infrastructure: Local-first • Session Management
-```
+- Reported in the repo: held-out MAE down 44.6% after automatic retraining.
 
-**Key Achievements:**
-- **Strict data governance** with UTF-8 CSV uploads up to 25 MB and four offline scikit-learn sample datasets
-- **Comprehensive analysis toolkit** including profiling, missingness detection, duplicates, outliers, correlations, grouping, and filtering
-- **Statistical rigor** with hypothesis testing and server-rendered charts for visual insights
-- **Immutable data architecture** with preview-and-confirm cleaning operations maintaining original dataset integrity
-- **Guarded ML baselines** for classification and regression with model comparisons and diagnostic visualizations
-- **Isolated session management** with streamed analysis progress and 60-minute TTL for security
+**Stack:** Python • MLflow • FastAPI • Docker • PSI drift
 
-**Impact:** Democratizes data science workflows for non-technical users, reducing time-to-insight by enabling natural language queries over complex datasets
-
-🔗 **[View repository](https://github.com/vamsee9201/data-science-adk-agent)** • **[Live demo](https://data-science-ai-agent-265050340558.us-central1.run.app/)**
+🔗 **[View repository](https://github.com/vamsee9201/driftguard)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🔎 **Hybrid RAG Evaluation**
-**Enterprise Document Intelligence & Knowledge Assistant**
+### 📈 **surecast**
+**Forecasting**
 
-A deployed knowledge assistant over **500 U.S. government publications** that sends one question through lexical (BM25), semantic (Vertex AI embeddings), and hybrid (reciprocal-rank fusion) retrieval, then answers with Gemini using document and page citations.
+A day-ahead bike-share demand forecaster that reports its uncertainty. Conformalized quantile regression gives prediction intervals, SHAP explains each forecast, and rolling-origin backtests guard against leakage. Includes a Streamlit dashboard.
 
-- Exact vector search over **109,226 embeddings** with no managed vector database
-- Hybrid retrieval reached **70.0% passage recall**; BM25 had the best judged answer score (0.637)
-- Cost-capped public deployment with streaming answers and evidence inspection
+- Reported: gradient boosting MAE 42.7 against 55.7 for a seasonal baseline.
 
-**Stack:** Python • FastAPI • Vertex AI • Gemini • SQLite FTS5 • React • Cloud Run
+**Stack:** Python • scikit-learn • SHAP • Streamlit • Conformal prediction
 
-🔗 **[View repository](https://github.com/vamsee9201/hybrid-rag-system)** • **[Live demo](https://govlens-265050340558.us-central1.run.app)**
+🔗 **[View repository](https://github.com/vamsee9201/surecast)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧩 **Enterprise MCP Integration**
-**Natural-language access to enterprise SaaS**
+### 🛡️ **Credit Card Fraud Detection**
+**Fraud detection**
 
-An authenticated **Model Context Protocol (MCP) server** exposing **33 typed tools** for timesheets, leave, tasks, and support tickets. Agents act within each user's permissions, and the web portal and the tools share the same business services and audit log.
+A Flask app for scoring card transactions. Pick logistic regression, random forest or XGBoost, enter a transaction, and get a fraud probability, a risk tier and a plain-language explanation from an LLM. Packaged with Docker.
 
-- Streamable HTTP transport with bearer-token personas and role-based approvals
-- Idempotent creation tools prevent duplicate records on retries
+- Three selectable models and low, medium and high risk tiers.
 
-**Stack:** Python • FastMCP • Google ADK • Next.js • Firestore
+**Stack:** Python • Flask • XGBoost • Docker • LangChain
 
-🔗 **[View repository](https://github.com/vamsee9201/enterprise-mcp-integration)**
+🔗 **[View repository](https://github.com/vamsee9201/creditcardfrauddetection-mlops)**
 
 </td>
 <td width="50%" valign="top">
 
-### ✅ **Agent Evals with DeepEval**
-**LLM evaluation for tool-using agents**
+### ⚙️ **modelcard**
+**MLOps**
 
-End-to-end evaluation of a multi-turn travel agent built with Google ADK, graded with DeepEval's conversational and agent metrics, including a check that the agent admits when nothing fits instead of inventing an answer.
+Generates a deterministic Markdown model card from a scikit-learn estimator and its metrics, as a library and a command-line tool. Identical inputs give byte-identical output, so cards can be diffed in CI.
 
-- **35 / 35 metric checks passed**: 5 scenarios × 7 metrics on Gemini 2.5 Flash
+- Runs fully offline; the demo uses scikit-learn's bundled Iris data.
 
-**Stack:** Google ADK • DeepEval • Gemini • Vertex AI • Python
+**Stack:** Python • scikit-learn • CLI • uv
 
-🔗 **[View repository](https://github.com/vamsee9201/deepeval-agent-evals)** • **[Dashboard](https://vamsee9201.github.io/deepeval-agent-evals/)**
+🔗 **[View repository](https://github.com/vamsee9201/modelcard)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤝 **Agent-to-Agent (A2A) Marketplace**
-**Multi-agent interoperability with the A2A protocol**
+### 🛡️ **Fraud Detection in Python**
+**Fraud detection**
 
-A purchasing concierge built with Google ADK orchestrates vendor agents built on different frameworks (a LangGraph restaurant, a CrewAI electronics store, and an ADK travel agency), all communicating over the **A2A protocol**.
+Compares fraud classifiers on 594,643 simulated bank transactions, 7,200 of them fraudulent: naive Bayes, logistic regression, a neural network, a decision tree and a random forest.
 
-**Stack:** Google ADK • LangGraph • CrewAI • A2A • Python
+- Reported: decision tree precision 0.90, recall 0.72.
 
-🔗 **[View repository](https://github.com/vamsee9201/agent-to-agent-marketplace)**
+_Originally developed for CSE 891 Data Mining at Michigan State University by Baylee Adams and Kyle Shope, per the repo README._
+
+**Stack:** Python • Jupyter • pandas
+
+🔗 **[View repository](https://github.com/vamsee9201/fraud-detection-in-python)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🏠 **Lean RAG**
-**Local vs cloud retrieval-augmented generation**
+### 💬 **Text Analysis with NLP**
+**NLP**
 
-A controlled study of whether a self-hosted RAG stack can match a cloud one on public GovInfo PDFs, with sealed test sets and blinded judging.
+A Streamlit app for text preprocessing, sentiment analysis, named-entity recognition, part-of-speech tagging and word clouds.
 
-- Fine-tuned Qwen3-Embedding-8B raised hybrid recall@5 from **66% to 82%**, above Vertex hybrid's 76%
-- Fully local stack scored **78.0%** vs **78.5%** for the cloud reference
+- Parameters for each task can be adjusted in the interface.
 
-**Stack:** Python • Qwen3 • BM25 • Vertex AI • Gemini • Fine-Tuning
+_[Based on Text-Analysis-Using-NLP-Streamlit by Mohammadreza Mohammadi (MIT license).](https://github.com/mohammadreza-mohammadi94/Text-Analysis-Using-NLP-Streamlit)_
 
-🔗 **[View repository](https://github.com/vamsee9201/lean-rag)**
+**Stack:** Python • Streamlit • NLP
+
+🔗 **[View repository](https://github.com/vamsee9201/text-analysis-using-nlp-streamlit)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 **AI-Augmented SOC**
+**Security AI**
+
+A research-grade, AI-assisted security operations centre. ML intrusion detection on CICIDS2017 features, LLM alert triage through Ollama, RAG over MITRE ATT&CK and CVE data, Wazuh ingestion and attack-campaign simulation.
+
+- Local-first: alert triage runs on a local Ollama model, not a hosted API.
+
+_[Based on AI_SOC by Abdul Bari (Apache-2.0 license).](https://github.com/zhadyz/AI_SOC)_
+
+**Stack:** Python • FastAPI • XGBoost • Ollama • Docker
+
+🔗 **[View repository](https://github.com/vamsee9201/ai_soc)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 **InfoHunter**
+**Security**
+
+A modular open-source-intelligence toolkit for usernames, emails and domains. It draws on sources such as Sherlock, Maigret, Holehe, HIBP, WHOIS and Shodan, and writes PDF or JSON reports.
+
+- Interactive and command-line modes.
+
+**Stack:** Python • OSINT • CLI • Streamlit
+
+🔗 **[View repository](https://github.com/vamsee9201/infohunter)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗄️ **Goodreads Data Pipeline**
+**Data engineering**
+
+A batch pipeline for Goodreads data. A Python API wrapper lands files in S3, Spark jobs transform them, Redshift stores the results, and Airflow schedules runs and data-quality checks.
+
+- Spark jobs are scheduled in Airflow to run every 10 minutes.
+
+_[Based on goodreads_etl_pipeline by Sanchit Kumar (MIT license).](https://github.com/san089/goodreads_etl_pipeline)_
+
+**Stack:** Python • Spark • Airflow • S3 • Redshift
+
+🔗 **[View repository](https://github.com/vamsee9201/goodreads_etl_pipeline)**
 
 </td>
 </tr>
 </table>
-
-### 📂 More Projects
-
-| Project | What it is |
-|---|---|
-| [adk-eval-suite-showcase](https://github.com/vamsee9201/adk-eval-suite-showcase) | Every documented Google ADK evaluation criterion and runner on one travel-concierge agent |
-| [llm-finetune-demo](https://github.com/vamsee9201/llm-finetune-demo) | Qwen3 1.7B fine-tuned with Unsloth + QLoRA, with before/after outputs |
-| [driftguard](https://github.com/vamsee9201/driftguard) | Self-monitoring ML lifecycle: MLflow registry, FastAPI serving, drift detection and retraining |
-| [surecast](https://github.com/vamsee9201/surecast) | Demand forecasting with conformal prediction intervals, SHAP and a Streamlit dashboard |
-| [creditcardfrauddetection-mlops](https://github.com/vamsee9201/creditcardfrauddetection-mlops) | Flask fraud-scoring app: logistic regression, random forest or XGBoost, risk tiers and LLM explanations, packaged with Docker |
-| [ai_soc](https://github.com/vamsee9201/ai_soc) | AI-augmented security operations centre: ML intrusion detection (CICIDS2017), local LLM alert triage via Ollama, RAG over MITRE ATT&CK and CVE data. Based on [AI_SOC](https://github.com/zhadyz/AI_SOC) by Abdul Bari (Apache-2.0) |
-| [infohunter](https://github.com/vamsee9201/infohunter) | Modular OSINT toolkit for usernames, emails and domains, with PDF or JSON reports and interactive and CLI modes |
-| [text-analysis-using-nlp-streamlit](https://github.com/vamsee9201/text-analysis-using-nlp-streamlit) | Streamlit NLP app: preprocessing, sentiment, named entities, POS tagging and word clouds. Based on [the original](https://github.com/mohammadreza-mohammadi94/Text-Analysis-Using-NLP-Streamlit) by Mohammadreza Mohammadi (MIT) |
-| [databricks-s3-pipeline](https://github.com/vamsee9201/databricks-s3-pipeline) | PySpark ETL on Databricks reading from and writing to Amazon S3 |
 
 ---
 
