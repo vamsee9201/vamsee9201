@@ -8,7 +8,7 @@
 -->
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:667eea&height=220&section=header&text=Vamsee%20Krishna%20Kotha&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=◉%20Data%20Scientist%20-%20AI%20◉%20Multi-Agent%20Systems%20◉%20RAG%20Architecture%20◉&descSize=16&descAlignY=55" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:667eea&height=220&section=header&text=Vamsee%20Krishna%20Kotha&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=◉%20AI%20Engineer%20◉%20Multi-Agent%20Systems%20◉%20RAG%20Architecture%20◉&descSize=16&descAlignY=55" />
 </div>
 
 <div align="center">
@@ -28,7 +28,7 @@ Vamsee Krishna Kotha • AI Engineer • Multi-Agent Systems Architect
 
 ┌─[vamsee@ai-terminal]─[~/career_stats]
 └──╼ $ ls -la achievements/
-drwxr-xr-x  3 years of enterprise AI experience
+drwxr-xr-x  4+ years of AI/ML experience
 drwxr-xr-x  10+ production AI systems delivered
 -rw-r--r--  85% reduction in manual processes
 -rw-r--r--  90% cost optimization in vector storage
@@ -56,6 +56,9 @@ drwxr-xr-x  10+ production AI systems delivered
 
 <div align="center">
 
+<a href="https://vamseekrishnakotha.com"><img src="https://img.shields.io/badge/🌐_View_My_Portfolio-vamseekrishnakotha.com-667EEA?style=for-the-badge&labelColor=1a1b27" alt="View my portfolio" height="40"/></a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-667EEA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vamseekrishnakotha.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vamsee-krishna-kotha)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vamsee9201)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vamseekrishnakotha2@gmail.com)
@@ -122,10 +125,10 @@ timeline
          : Foundation in Software Development
     2021 : Data Scientist Role
          : Mphasis India
-         : Tableau Analytics & Optimization
-    2023 : Masters Program Began
+         : ML Models, Forecasting & Power BI
+    2023 : Master of Science Began
          : UT Dallas Business Analytics & AI
-         : Advanced AI/ML Specialization
+         : Graduated Dec 2024
     2024 : AI Data Engineer Intern
          : Global Technology Solutions
          : RAG Systems & Cost Optimization
@@ -151,6 +154,7 @@ timeline
 - **Implemented the Agent-to-Agent (A2A) protocol** for orchestrated multi-agent collaboration, enabling seamless coordination between 3+ specialized agents per workflow with context sharing and task delegation
 - **Built an agentic data analysis system** integrating BigQuery and enterprise data sources, **reducing manual reporting effort by 70%** through automated insight generation, trend detection, and executive summary creation
 - **Integrated MCP (Model Context Protocol) servers** to connect AI agents with external tools and data sources, enabling seamless access to **10+ enterprise systems and APIs** including databases, CRMs, and analytics platforms
+- **Developed LLM evaluation workflows** for RAG and agentic AI applications, assessing retrieval quality, response accuracy, and hallucination patterns to improve prompt and workflow performance
 
 **Technologies:** LangGraph • Google ADK • BigQuery • MCP • Multi-Agent Orchestration • A2A Protocol • Enterprise Integration
 
@@ -166,7 +170,7 @@ timeline
 - **Built production RAG-powered chatbots** using AWS Bedrock and Google Vertex AI with LangChain, serving **3+ enterprise clients** with agentic retrieval workflows featuring tool-calling, context management, and multi-turn conversations
 - **Engineered a custom vector storage solution on S3** replacing AWS OpenSearch Serverless, achieving **90% cost reduction** in vector database expenses while maintaining production reliability and sub-second query performance
 - **Developed a database RAG system** enabling LLMs to agentically query SQL databases with natural language, **improving response accuracy by 30%** over traditional vector-only retrieval on structured data through schema-aware query generation
-- **Architected a RAG SaaS platform** enabling customers to upload documents and deploy AI chat widgets on their websites, successfully **onboarding 5+ early adopters** with custom branding and domain-specific knowledge bases
+- **Architected a reusable RAG SaaS platform** integrating document processing, embeddings, vector search, metadata filtering, retrieval, and LLM-based generation for enterprise knowledge access workflows
 - **Optimized retrieval pipelines** through hybrid search strategies combining dense embeddings, BM25, and metadata filtering, achieving superior relevance scores across diverse document types
 
 **Technologies:** AWS Bedrock • Google Vertex AI • LangChain • S3 Vector Storage • SQL RAG • SaaS Architecture • Hybrid Search
@@ -195,18 +199,29 @@ business metrics, improving forecast reliability by approximately 15%.
 </td>
 <td width="50%" valign="top">
 
-### 🎓 **Academic Foundation**
-**`Vellore Institute of Technology • India • 2018 – 2022`**
+### 🎓 **Education**
+
+**Master of Science, Business Analytics and Artificial Intelligence**
+**`The University of Texas at Dallas • Richardson, TX • Jan 2023 – Dec 2024`**
+
+<img src="https://img.shields.io/badge/🤖_Artificial_Intelligence-667EEA?style=flat-square&labelColor=1a1b27"/>
+<img src="https://img.shields.io/badge/📊_Business_Analytics-F39C12?style=flat-square&labelColor=1a1b27"/>
+
+- Graduate study in **machine learning, AI, statistics, and data-driven decision making**
+
+**Bachelor of Technology, Computer Science**
+**`Vellore Institute of Technology • India • Jun 2018 – Jun 2022`**
 
 <img src="https://img.shields.io/badge/💻_Computer_Science-3498DB?style=flat-square&labelColor=1a1b27"/>
 <img src="https://img.shields.io/badge/🏗️_Software_Engineering-2ECC71?style=flat-square&labelColor=1a1b27"/>
 
-- **Bachelor of Technology in Computer Science** with focus on software engineering fundamentals, data structures, algorithms, and system design
-- Built strong foundation in **programming paradigms, database systems, and software architecture** that underpins current AI engineering work
-- Developed multiple **full-stack projects** demonstrating end-to-end software development capabilities from requirements gathering to deployment
-- Gained expertise in **problem-solving methodologies** and computational thinking that translates directly to AI system design and optimization
+- Foundation in **data structures, algorithms, database systems, and software design**
 
-**Core Competencies:** Algorithms • Data Structures • System Design • Software Engineering • Database Management
+### 📜 **Certifications**
+
+- **Professional Machine Learning Engineer** • Google Cloud • Mar 2026
+- **Generative AI Leader** • Google Cloud • Nov 2025
+- **Associate Cloud Engineer** • Google Cloud • Sep 2025
 
 </td>
 </tr>
@@ -244,5 +259,107 @@ Infrastructure: Local-first • Session Management
 
 **Impact:** Democratizes data science workflows for non-technical users, reducing time-to-insight by enabling natural language queries over complex datasets
 
+🔗 **[View repository](https://github.com/vamsee9201/data-science-adk-agent)** • **[Live demo](https://data-science-ai-agent-265050340558.us-central1.run.app/)**
+
 </td>
-<td width="50%" val
+<td width="50%" valign="top">
+
+### 🔎 **Hybrid RAG Evaluation**
+**Enterprise Document Intelligence & Knowledge Assistant**
+
+A deployed knowledge assistant over **500 U.S. government publications** that sends one question through lexical (BM25), semantic (Vertex AI embeddings), and hybrid (reciprocal-rank fusion) retrieval, then answers with Gemini using document and page citations.
+
+- Exact vector search over **109,226 embeddings** with no managed vector database
+- Hybrid retrieval reached **70.0% passage recall**; BM25 had the best judged answer score (0.637)
+- Cost-capped public deployment with streaming answers and evidence inspection
+
+**Stack:** Python • FastAPI • Vertex AI • Gemini • SQLite FTS5 • React • Cloud Run
+
+🔗 **[View repository](https://github.com/vamsee9201/hybrid-rag-system)** • **[Live demo](https://govlens-265050340558.us-central1.run.app)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧩 **Enterprise MCP Integration**
+**Natural-language access to enterprise SaaS**
+
+An authenticated **Model Context Protocol (MCP) server** exposing **33 typed tools** for timesheets, leave, tasks, and support tickets. Agents act within each user's permissions, and the web portal and the tools share the same business services and audit log.
+
+- Streamable HTTP transport with bearer-token personas and role-based approvals
+- Idempotent creation tools prevent duplicate records on retries
+
+**Stack:** Python • FastMCP • Google ADK • Next.js • Firestore
+
+🔗 **[View repository](https://github.com/vamsee9201/enterprise-mcp-integration)**
+
+</td>
+<td width="50%" valign="top">
+
+### ✅ **Agent Evals with DeepEval**
+**LLM evaluation for tool-using agents**
+
+End-to-end evaluation of a multi-turn travel agent built with Google ADK, graded with DeepEval's conversational and agent metrics, including a check that the agent admits when nothing fits instead of inventing an answer.
+
+- **35 / 35 metric checks passed**: 5 scenarios × 7 metrics on Gemini 2.5 Flash
+
+**Stack:** Google ADK • DeepEval • Gemini • Vertex AI • Python
+
+🔗 **[View repository](https://github.com/vamsee9201/deepeval-agent-evals)** • **[Dashboard](https://vamsee9201.github.io/deepeval-agent-evals/)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤝 **Agent-to-Agent (A2A) Marketplace**
+**Multi-agent interoperability with the A2A protocol**
+
+A purchasing concierge built with Google ADK orchestrates vendor agents built on different frameworks (a LangGraph restaurant, a CrewAI electronics store, and an ADK travel agency), all communicating over the **A2A protocol**.
+
+**Stack:** Google ADK • LangGraph • CrewAI • A2A • Python
+
+🔗 **[View repository](https://github.com/vamsee9201/agent-to-agent-marketplace)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 **Lean RAG**
+**Local vs cloud retrieval-augmented generation**
+
+A controlled study of whether a self-hosted RAG stack can match a cloud one on public GovInfo PDFs, with sealed test sets and blinded judging.
+
+- Fine-tuned Qwen3-Embedding-8B raised hybrid recall@5 from **66% to 82%**, above Vertex hybrid's 76%
+- Fully local stack scored **78.0%** vs **78.5%** for the cloud reference
+
+**Stack:** Python • Qwen3 • BM25 • Vertex AI • Gemini • Fine-Tuning
+
+🔗 **[View repository](https://github.com/vamsee9201/lean-rag)**
+
+</td>
+</tr>
+</table>
+
+### 📂 More Projects
+
+| Project | What it is |
+|---|---|
+| [adk-eval-suite-showcase](https://github.com/vamsee9201/adk-eval-suite-showcase) | Every documented Google ADK evaluation criterion and runner on one travel-concierge agent |
+| [llm-finetune-demo](https://github.com/vamsee9201/llm-finetune-demo) | Qwen3 1.7B fine-tuned with Unsloth + QLoRA, with before/after outputs |
+| [driftguard](https://github.com/vamsee9201/driftguard) | Self-monitoring ML lifecycle: MLflow registry, FastAPI serving, drift detection and retraining |
+| [surecast](https://github.com/vamsee9201/surecast) | Demand forecasting with conformal prediction intervals, SHAP and a Streamlit dashboard |
+| [creditcardfrauddetection-mlops](https://github.com/vamsee9201/creditcardfrauddetection-mlops) | Fraud scoring app with three models, risk tiers and LLM explanations |
+| [databricks-s3-pipeline](https://github.com/vamsee9201/databricks-s3-pipeline) | PySpark ETL on Databricks reading from and writing to Amazon S3 |
+
+---
+
+<div align="center">
+
+### 🌐 See everything in one place
+
+<a href="https://vamseekrishnakotha.com"><img src="https://img.shields.io/badge/Open_Portfolio-vamseekrishnakotha.com-667EEA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1b27" alt="Open portfolio" height="44"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:1a1b27,100:0d1117&height=120&section=footer" />
+
+</div>
