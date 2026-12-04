@@ -349,7 +349,10 @@ A controlled study of whether a self-hosted RAG stack can match a cloud one on p
 | [llm-finetune-demo](https://github.com/vamsee9201/llm-finetune-demo) | Qwen3 1.7B fine-tuned with Unsloth + QLoRA, with before/after outputs |
 | [driftguard](https://github.com/vamsee9201/driftguard) | Self-monitoring ML lifecycle: MLflow registry, FastAPI serving, drift detection and retraining |
 | [surecast](https://github.com/vamsee9201/surecast) | Demand forecasting with conformal prediction intervals, SHAP and a Streamlit dashboard |
-| [creditcardfrauddetection-mlops](https://github.com/vamsee9201/creditcardfrauddetection-mlops) | Fraud scoring app with three models, risk tiers and LLM explanations |
+| [creditcardfrauddetection-mlops](https://github.com/vamsee9201/creditcardfrauddetection-mlops) | Flask fraud-scoring app: logistic regression, random forest or XGBoost, risk tiers and LLM explanations, packaged with Docker |
+| [ai_soc](https://github.com/vamsee9201/ai_soc) | AI-augmented security operations centre: ML intrusion detection (CICIDS2017), local LLM alert triage via Ollama, RAG over MITRE ATT&CK and CVE data. Based on [AI_SOC](https://github.com/zhadyz/AI_SOC) by Abdul Bari (Apache-2.0) |
+| [infohunter](https://github.com/vamsee9201/infohunter) | Modular OSINT toolkit for usernames, emails and domains, with PDF or JSON reports and interactive and CLI modes |
+| [text-analysis-using-nlp-streamlit](https://github.com/vamsee9201/text-analysis-using-nlp-streamlit) | Streamlit NLP app: preprocessing, sentiment, named entities, POS tagging and word clouds. Based on [the original](https://github.com/mohammadreza-mohammadi94/Text-Analysis-Using-NLP-Streamlit) by Mohammadreza Mohammadi (MIT) |
 | [databricks-s3-pipeline](https://github.com/vamsee9201/databricks-s3-pipeline) | PySpark ETL on Databricks reading from and writing to Amazon S3 |
 
 ---
